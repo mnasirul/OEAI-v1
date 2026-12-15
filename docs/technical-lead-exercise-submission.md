@@ -55,7 +55,7 @@ I used GitHub Copilot in this session and supplied the candidate pack and the ta
 
 ## Time and conversation record
 
-**Time taken:** approximately 10 minutes (estimate).
+**Time taken:** approximately 25 minutes (estimate).
 
 **Conversation export (excerpt; no share URL is available in this environment):**
 
