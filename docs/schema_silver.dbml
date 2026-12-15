@@ -72,7 +72,7 @@ Table dim_StudentExtended [note: 'No note', headercolor: #011B4E] {
   
   In_LEA_Care bit [note: 'TRUE/FALSE']
   Ever_In_Care bit [note: 'True, False or None (sometimes only True/None)']
-  Free_School_Meals bit [note: 'currently True, False or None']
+  FSM_Eligible bit [note: 'TRUE if pupil is eligible for free school meals']
   Free_School_Meals_6 bit [note: 'TRUE/FALSE']
   English_As_Additional_Language bit [note: 'currently True, False or None']
   English_As_Additional_Language_Status bit [note: 'currently None']
@@ -82,6 +82,7 @@ Table dim_StudentExtended [note: 'No note', headercolor: #011B4E] {
   Gifted_And_Talented_Status bit [note: 'TRUE/FALSE']
   Child_Protection_Plan bit [note: 'currently True, False or None']
   Child_In_Need bit [note: 'currently True, False or None']
+  Safeguarding_Notes varchar [note: 'free text, from MIS or safeguarding system where available']
   
   Enrolment_Status varchar [note: 'inconsistent']
   Admission_Date date [note: 'formats are inconsistent']
